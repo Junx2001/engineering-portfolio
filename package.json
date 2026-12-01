@@ -1,0 +1,12 @@
+{
+  "name": "portfolio-senior",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node serve.mjs --dev",
+    "preview": "node serve.mjs",
+    "lint": "node --check src/render.mjs && node --check serve.mjs && node --check portfolio.js"
+  }
+}
